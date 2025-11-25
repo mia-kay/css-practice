@@ -1,0 +1,119 @@
+ body {
+    margin: 0;
+     padding: 0;
+    background: #e8f0fe;
+    font-family: Arial, sans-serif;
+ }
+
+ h1{
+    font-size: 34px;
+    font-weight: normal;
+ }
+
+ .form {
+     background: white;
+    width: 45%;
+    margin: 40px auto;
+    padding:  30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+ }
+
+
+ .input {
+     border: none;                 
+    border-bottom: 2px solid #ccc; 
+ }
+
+  .button {
+
+    border: none;
+    width: 100px;
+    height: 45px;
+    border-radius: 5px;
+    
+ }
+
+ #submit-button{
+     color: white;
+    background-color: rgb(31, 129, 210);
+ }
+
+ #clear-button{
+color: rgb(31, 129, 210);
+background-color:#e8f0fe;
+
+ }
+
+ .footer-bar{
+     width: 17%;
+    height: 8px;              
+    background-color: #34a853; 
+  border-radius: 8px;
+  margin-top: 20px;
+ }
+
+
+ .row {
+    display: flex;     
+    gap: 20px;         
+    margin-top: 5px;
+}
+
+.column {
+    flex: 1;           
+}
+
+.column input {
+    width: 80%;
+}
+
+.footer{
+    width: 45%;
+   margin: 40px auto;
+}
+
+.logo{
+    margin: auto 45%;
+    color: grey;
+}
+
+a{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: grey;
+    font-size: 15px;
+
+}
+
+#forms{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: grey;
+    font-size: 20px;
+    text-decoration: none;
+  
+}
+.p{
+    text-align: center;
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 25px;
+}
+
+#p{
+       font-size: 14px;
+    color: grey;
+    margin-bottom: 25px;
+    margin-left: 350px;
+}
+#switch{
+    color: blue;
+    text-decoration: underline;
+}
+.email{
+ 
+    color: grey;
+}
+
+#first-container{
+    border-top:rgb(31, 129, 210) solid 13px ;
+}
