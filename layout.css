@@ -1,0 +1,66 @@
+.body{
+    padding: 0px 350px;
+}
+
+.navbar {
+    height: 60px;
+    background-color: teal;
+    margin-bottom: 20px;
+}
+
+.hero{
+    height: 250px;
+    background-color: teal;
+    margin-bottom: 10px;
+}
+
+.row{
+    display: flex;
+  
+}
+
+.container1, .container2, .container3 {
+    height: 250px;
+    background-color: teal;
+    width: 300px;
+     margin-top: 20px;
+   margin-bottom: 20px;
+  
+}
+
+.container1{
+   margin-right: auto;
+  
+}
+
+.container3 {
+   margin-right: 0px;
+}
+
+.container2{  
+   margin-right:auto;
+}
+
+.footer{
+    background-color: teal;
+    height: 80px;
+    margin-top: 10px;
+  
+}
+
+/* .columns{
+    background-color: teal;
+    display: flex;
+
+}
+
+.col{
+    width: 200px;
+    height: 200px;
+    background-color: teal;
+}
+
+.footer{
+    background-color: teal;
+    height: 60px;
+} */
